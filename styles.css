@@ -52,7 +52,8 @@ figure {
 }
 a:focus-visible,
 summary:focus-visible,
-.tour-track:focus-visible {
+.tour-track:focus-visible,
+.table-scroll:focus-visible {
   outline: 3px solid var(--purple);
   outline-offset: 5px;
 }
