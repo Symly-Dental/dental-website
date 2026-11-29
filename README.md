@@ -1,10 +1,10 @@
 # Symly website
 
-Static HTML/CSS website for [Symly](https://symlydental.com/).
-GitHub Pages publishes the repository root from `main`; no build step is needed.
+The static HTML and CSS website for [Symly](https://symlydental.com/).
+GitHub Pages publishes the repository root from `main`. The site has no build step.
 
-The privacy notice, the complaints procedure and the accessibility statement are the pages `privacy.html`, `complaints.html` and `accessibility.html`. [AGENTS.md](AGENTS.md#legal-documents) says how to change them.
+The pages `privacy.html`, `complaints.html` and `accessibility.html` show the legal documents. [AGENTS.md](AGENTS.md#legal-documents) says how to change them. The page `compliance.html` gives the security and NHS standards.
 
-To preview locally, double-click `index.html` to open it in your browser.
+To see the site on your computer, open `index.html` in your browser.
 
-See [AGENTS.md](AGENTS.md) for design and maintenance guidance.
+[AGENTS.md](AGENTS.md) gives the design and maintenance rules.

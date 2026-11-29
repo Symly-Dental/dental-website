@@ -122,6 +122,7 @@ summary:focus-visible,
 .desktop-nav a,
 .text-link {
   padding: 10px 0;
+  white-space: nowrap;
 }
 .desktop-nav a:hover,
 .text-link:hover {
@@ -162,6 +163,7 @@ summary:focus-visible,
   min-height: 43px;
   padding: 0 17px;
   font-size: 12px;
+  white-space: nowrap;
 }
 .button-secondary {
   background: transparent;
@@ -1607,6 +1609,14 @@ p {
   }
 }
 @media (max-width: 1000px) {
+  .nav-wrap {
+    gap: 16px;
+  }
+  .desktop-nav,
+  .nav-actions {
+    gap: 18px;
+    font-size: 15px;
+  }
   .footer-main {
     grid-template-columns: repeat(4, 1fr);
     gap: 30px;

@@ -3,7 +3,7 @@
 The marketing website. It is plain HTML and CSS. GitHub Pages serves the repository root from `main`.
 
 - Keep the site free of a build step, unless a task asks for one.
-- `index.html` is the marketing page. `compliance.html` gives the security and NHS standards and the security contact. `privacy.html` is the privacy notice. `complaints.html` is the complaints procedure. `accessibility.html` is the accessibility statement. `styles.css` holds the shared styles.
+- `index.html` is the marketing page. `about.html` is the page about the company. `compliance.html` gives the security and NHS standards and the security contact. `privacy.html` is the privacy notice. `complaints.html` is the complaints procedure. `accessibility.html` is the accessibility statement. `styles.css` holds the shared styles.
 
 ## Legal documents
 
