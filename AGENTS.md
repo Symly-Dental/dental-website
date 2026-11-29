@@ -7,25 +7,22 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page repeats the text of a Word master:
+The site shows three legal documents as pages. Each page repeats the text of a Word master in Google Drive:
 
-- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx` in Google Drive, in `03 Compliance & Security/05 Privacy Notices & Terms/Website`.
-- `complaints.html` is the complaints procedure. Its master is `documents/complaints-procedure.docx`.
-- `accessibility.html` is the accessibility statement. Its master is `documents/accessibility-statement.docx`.
+- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx`, in `03 Compliance & Security/05 Privacy Notices & Terms/Website`.
+- `complaints.html` is the complaints procedure.
+- `accessibility.html` is the accessibility statement.
 
 To change a legal document, do these steps:
 
 1. Change the Word master first.
-2. For a master in `documents/`, replace the file with the new version. Keep the same file name.
-3. Make the page repeat the same text, sentence for sentence.
-4. Set the "Last updated" date on the page.
-5. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
-6. Set the `<lastmod>` of the page in `sitemap.xml`.
+2. Make the page repeat the same text, sentence for sentence.
+3. Set the "Last updated" date on the page.
+4. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
+5. Set the `<lastmod>` of the page in `sitemap.xml`.
 
-- Do not edit a Word file in `documents/` here. Get the new version from the owner.
 - Do not write a page in a different text from its Word master.
 - Do not put the "Document control" or "Version history" tables of a master on its page.
-- Keep the file names in `documents/`, because other documents link to them.
 
 ## How to work
 
