@@ -3,7 +3,7 @@
 The marketing website. It is plain HTML and CSS. GitHub Pages serves the repository root from `main`.
 
 - Keep the site free of a build step, unless a task asks for one.
-- `index.html` is the marketing page. `legal.html` lists the legal documents and the compliance standards. `privacy.html` is the privacy notice. `complaints.html` is the complaints procedure. `accessibility.html` is the accessibility statement. `styles.css` holds the shared styles.
+- `index.html` is the marketing page. `legal.html` lists the legal documents. `compliance.html` gives the security and NHS standards and the security contact. `privacy.html` is the privacy notice. `complaints.html` is the complaints procedure. `accessibility.html` is the accessibility statement. `styles.css` holds the shared styles.
 
 ## Legal documents
 
@@ -97,12 +97,12 @@ Code, commands, file names and page copy are not in this rule.
 - The CSP blocks the email-decoding script of Cloudflare. Without the wrapper, addresses show as "[email protected]".
 - `.well-known/security.txt` gives the security contact. `.nojekyll` lets GitHub Pages serve the dot-folder.
 - The owner renews `security.txt` each year.
-- The "Compliance" section of `legal.html` gives the status of Cyber Essentials, the DSPT and DCB0129. Check each status change with the owner.
+- `compliance.html` gives the status of Cyber Essentials, the DSPT and DCB0129. Check each status change with the owner.
 - The DSPT is the NHS Data Security and Protection Toolkit. DCB0129 is the NHS clinical risk management standard for health IT manufacturers.
 - The security text on the site may only repeat the security measures in the data processing agreement. Change the agreement first, then the page.
 - Do not use absolute words such as "never", "every" or "at any time" in security text unless the measure is verified in production.
-- The DSPT assessment is valid to 30 June 2028. Publish a new assessment before then, or remove the claim from `legal.html` and `index.html`.
-- The Cyber Essentials certificate expires on 18 November 2027. Renew it before then, or remove the claim from `legal.html` and `index.html`.
+- The DSPT assessment is valid to 30 June 2028. Publish a new assessment before then, or remove the claim from `compliance.html` and `index.html`.
+- The Cyber Essentials certificate expires on 18 November 2027. Renew it before then, or remove the claim from `compliance.html` and `index.html`.
 - The company is Symly Ltd. The product is Symly. Do not use "Symly Dental" as a name.
 - Check new product claims with the owner.
 - Do not invent prices, testimonials, guarantees or certifications.
