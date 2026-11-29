@@ -7,28 +7,25 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The privacy notice is the page `privacy.html`. Its master copy is the Word file `Privacy Notice.docx` in Google Drive, in `03 Compliance & Security/05 Privacy Notices & Terms/Website`.
+The site shows three legal documents as pages. Each page repeats the text of a Word master:
 
-The complaints procedure and the accessibility statement are Word files in `documents/`. The site links to them as downloads.
+- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx` in Google Drive, in `03 Compliance & Security/05 Privacy Notices & Terms/Website`.
+- `complaints.html` is the complaints procedure. Its master is `documents/complaints-procedure.docx`.
+- `accessibility.html` is the accessibility statement. Its master is `documents/accessibility-statement.docx`.
 
-To change the privacy notice, do these steps:
+To change a legal document, do these steps:
 
-1. Change the Word master first.
-2. Make `privacy.html` repeat the same text, sentence for sentence.
-3. Set the "Last updated" date on the page.
-4. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
-5. Set the `<lastmod>` of `privacy.html` in `sitemap.xml`.
+1. Get the new version of the Word master from the owner.
+2. For a master in `documents/`, replace the file. Keep the same file name.
+3. Make the page repeat the same text, sentence for sentence.
+4. Set the "Last updated" date on the page.
+5. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
+6. Set the `<lastmod>` of the page in `sitemap.xml`.
 
-To change a Word file in `documents/`, do these steps:
-
-1. Get the new version of the Word file from the owner.
-2. Replace the file in `documents/`. Keep the same file name.
-3. Commit the file.
-
-- Do not edit the Word files here. Change only the master copy.
-- Do not write the privacy notice in a different text from its Word master.
-- Do not write the complaints procedure or the accessibility statement as an HTML page.
-- Keep the file names in `documents/`, because other pages and documents link to them.
+- Do not edit a Word master here. Only the owner changes it.
+- Do not write a page in a different text from its Word master.
+- Do not put the "Document control" or "Version history" tables of a master on its page.
+- Keep the file names in `documents/`, because other documents link to them.
 
 ## How to work
 
