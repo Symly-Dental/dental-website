@@ -7,22 +7,24 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page repeats the text of a Word master in Google Drive:
+The site shows three legal documents as pages. Each page repeats the text of a Word master. The masters are in Google Drive, in `My Drive/Symly/03 Compliance & Security/05 Privacy Notices & Terms/Website`:
 
-- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx`, in `03 Compliance & Security/05 Privacy Notices & Terms/Website`.
-- `complaints.html` is the complaints procedure.
-- `accessibility.html` is the accessibility statement.
+- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx`.
+- `complaints.html` is the complaints procedure. Its master is `Complaints Procedure.docx`.
+- `accessibility.html` is the accessibility statement. Its master is `Accessibility Statement.docx`.
 
 To change a legal document, do these steps:
 
 1. Change the Word master first.
 2. Make the page repeat the same text, sentence for sentence.
-3. Set the "Last updated" date on the page.
-4. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
-5. Set the `<lastmod>` of the page in `sitemap.xml`.
+3. Set the version and the "Last updated" date on the page. Use the version and the date of the master.
+4. Add a row to the "Version history" table on the page. Use the version, the date and the change from the master.
+5. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
+6. Set the `<lastmod>` of the page in `sitemap.xml`.
 
 - Do not write a page in a different text from its Word master.
-- Do not put the "Document control" or "Version history" tables of a master on its page.
+- Do not put the "Document control" table of a master on its page.
+- Do not put the "Author" or "Approved by" columns of the version history on a page.
 
 ## How to work
 

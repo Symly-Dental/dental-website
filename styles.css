@@ -1267,7 +1267,7 @@ p {
 .page-content td {
   color: var(--muted);
 }
-.page-content td:last-child {
+.page-content td:not(:last-child) {
   white-space: nowrap;
 }
 .platform-section {
