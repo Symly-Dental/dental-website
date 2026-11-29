@@ -3,7 +3,7 @@
 The marketing website. It is plain HTML and CSS. GitHub Pages serves the repository root from `main`.
 
 - Keep the site free of a build step, unless a task asks for one.
-- `index.html` is the marketing page. `legal.html` lists the legal documents and the compliance standards. `privacy.html` is the privacy notice. `styles.css` holds the shared styles.
+- `index.html` is the marketing page. `legal.html` lists the legal documents and the compliance standards. `privacy.html` is the privacy notice. `complaints.html` is the complaints procedure. `accessibility.html` is the accessibility statement. `styles.css` holds the shared styles.
 
 ## Legal documents
 
@@ -15,14 +15,14 @@ The site shows three legal documents as pages. Each page repeats the text of a W
 
 To change a legal document, do these steps:
 
-1. Get the new version of the Word master from the owner.
-2. For a master in `documents/`, replace the file. Keep the same file name.
+1. Change the Word master first.
+2. For a master in `documents/`, replace the file with the new version. Keep the same file name.
 3. Make the page repeat the same text, sentence for sentence.
 4. Set the "Last updated" date on the page.
 5. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
 6. Set the `<lastmod>` of the page in `sitemap.xml`.
 
-- Do not edit a Word master here. Only the owner changes it.
+- Do not edit a Word file in `documents/` here. Get the new version from the owner.
 - Do not write a page in a different text from its Word master.
 - Do not put the "Document control" or "Version history" tables of a master on its page.
 - Keep the file names in `documents/`, because other documents link to them.
