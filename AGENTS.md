@@ -71,7 +71,8 @@ When your work merges into `main`, clean up after it at once. Do not ask the use
 
 Ask the user before each destructive action. Do it only after a clear yes, or when the request already allows it.
 
-- Destructive actions include: delete a branch, force-push, rewrite or amend pushed history, `git reset --hard`, delete files, worktrees or data, and drop or change a database.
+- These git actions are destructive: delete a branch, force-push, rewrite or amend pushed history, and `git reset --hard`.
+- These actions are also destructive: delete files, worktrees or data, and drop or change a database.
 - Name the action and its targets. Say if you can undo it.
 - A yes for one action does not apply to the next action.
 - The cleanup after a merge needs no yes. [Branches and worktrees](#branches-and-worktrees) gives its steps and limits.
@@ -104,7 +105,8 @@ Code, commands, file names and page copy are not in this rule.
 - `compliance.html` gives the status of Cyber Essentials, the DSPT and DCB0129. Check each status change with the owner.
 - The DSPT is the NHS Data Security and Protection Toolkit. DCB0129 is the NHS clinical risk management standard for health IT manufacturers.
 - The security text on the site may only repeat the security measures in the data processing agreement. Change the agreement first, then the page.
-- Do not use absolute words such as "never", "every" or "at any time" in security text unless the measure is verified in production.
+- Do not use absolute words such as "never", "every" or "at any time" in security text.
+- You can use an absolute word only for a measure that is verified in production.
 - The DSPT assessment is valid to 30 June 2028. Publish a new assessment before then, or remove the claim from `compliance.html` and `index.html`.
 - The Cyber Essentials certificate expires on 18 November 2027. Renew it before then, or remove the claim from `compliance.html` and `index.html`.
 - The company is Symly Ltd. The product is Symly. Do not use "Symly Dental" as a name.
