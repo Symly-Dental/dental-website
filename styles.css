@@ -1618,6 +1618,9 @@ p {
   }
 }
 @media (max-width: 850px) {
+  html {
+    scroll-padding-top: 130px;
+  }
   .demo-card {
     grid-template-columns: 1fr;
   }
