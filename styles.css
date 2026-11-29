@@ -1632,8 +1632,9 @@ p {
   }
   .mobile-nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 35px;
+    gap: 4px 24px;
     padding: 0 16px 12px;
     font-size: 14px;
   }
@@ -1709,7 +1710,7 @@ p {
 }
 @media (max-width: 560px) {
   html {
-    scroll-padding-top: 130px;
+    scroll-padding-top: 160px;
   }
   .container {
     width: calc(100% - 40px);
@@ -1758,8 +1759,7 @@ p {
     height: 14px;
   }
   .mobile-nav {
-    justify-content: space-between;
-    gap: 4px;
+    gap: 4px 12px;
     padding: 0 20px 10px;
   }
   .hero {
