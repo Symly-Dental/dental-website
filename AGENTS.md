@@ -107,6 +107,7 @@ Code, commands, file names and page copy are not in this rule.
 - The DSPT is the NHS Data Security and Protection Toolkit. DCB0129 is the NHS clinical risk management standard for health IT manufacturers.
 - The security text on the site may only repeat the security measures in the data processing agreement. Change the agreement first, then the page.
 - Do not use absolute words such as "never", "every" or "at any time" in security text unless the measure is verified in production.
+- The DSPT assessment is valid to 30 June 2028. Publish a new assessment before then, or remove the claim from `legal.html` and `index.html`.
 - The Cyber Essentials certificate expires on 18 November 2027. Renew it before then, or remove the claim from `legal.html` and `index.html`.
 - The company is Symly Ltd. The product is Symly. Do not use "Symly Dental" as a name.
 - Check new product claims with the owner.
