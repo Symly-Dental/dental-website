@@ -1,0 +1,26 @@
+# Symly
+
+> Symly is browser-based dental practice management software for UK dental practices. Symly Ltd, a software company in Manchester, England, makes it.
+
+Symly brings appointments, patient records, clinical charting, treatment planning, billing and practice reporting into one system. It runs in a web browser, so a practice needs no server.
+
+Key facts:
+
+- Clinical work keeps going in an internet outage. Staff can write notes, chart, update treatment plans and move booked appointments. Changes upload when the connection returns. New bookings, payments, messages and documents need a connection.
+- Patients use a patient portal, a forms tablet and a check-in kiosk. Symly Bridge is an optional Windows app that files X-rays and scanned documents into the patient record.
+- NHS claims are coming soon. Symly is built for the NHS Dental Services Portal (NHSDSP), which replaces WebEDI. Claims are not available yet.
+- Symly Ltd is certified under Cyber Essentials. The certificate is due for renewal on 18 November 2027.
+- Symly Ltd has met the standards of the NHS Data Security and Protection Toolkit (DSPT) for 2026-27. The assessment is valid to 30 June 2028.
+- DCB0129 clinical risk management is in final implementation.
+- Pricing is by enquiry. To book a demo or ask for pricing, email hello@symlydental.com.
+- Symly Ltd is registered in England and Wales, company number 17162506. It is registered with the Information Commissioner's Office, registration number ZC279999.
+- Practices sign in at practice.symly.dental.
+
+## Pages
+
+- [Home](https://symlydental.com/): what Symly does, how it works in an outage, and frequently asked questions
+- [About Symly](https://symlydental.com/about.html): the company, what Symly does and how to contact Symly Ltd
+- [Compliance](https://symlydental.com/compliance.html): Cyber Essentials, the DSPT, DCB0129 and how to report a security concern
+- [Privacy notice](https://symlydental.com/privacy.html)
+- [Complaints procedure](https://symlydental.com/complaints.html)
+- [Accessibility statement](https://symlydental.com/accessibility.html)

@@ -34,15 +34,39 @@
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "@id": "https://symlydental.com/about.html#webpage",
-  "url": "https://symlydental.com/about.html",
-  "name": "About Symly",
-  "description": "About Symly: UK dental practice management software built by Symly Ltd in Manchester. Who we are, what Symly does and how to contact us.",
-  "inLanguage": "en-GB",
-  "isPartOf": { "@id": "https://symlydental.com/#website" },
-  "about": { "@id": "https://symlydental.com/#organization" },
-  "mainEntity": { "@id": "https://symlydental.com/#organization" }
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://symlydental.com/about.html#webpage",
+      "url": "https://symlydental.com/about.html",
+      "name": "About Symly",
+      "description": "About Symly: UK dental practice management software built by Symly Ltd in Manchester. Who we are, what Symly does and how to contact us.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://symlydental.com/#website"
+      },
+      "about": {
+        "@id": "https://symlydental.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://symlydental.com/#organization"
+      },
+      "dateModified": "2026-11-30"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://symlydental.com/#website",
+      "url": "https://symlydental.com/",
+      "name": "Symly"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://symlydental.com/#organization",
+      "name": "Symly",
+      "legalName": "Symly Ltd",
+      "url": "https://symlydental.com/"
+    }
+  ]
 }
     </script>
   </head>
@@ -143,7 +167,7 @@
         <a href="mailto:hello@symlydental.com">hello@symlydental.com</a>.
         Please do not include patient information in your enquiry. Existing
         users can <a href="https://practice.symly.dental">sign in</a> to the
-        Symly practice workspace. Read our
+        Symly practice workspace at practice.symly.dental. Read our
         <a href="privacy.html">privacy notice</a> for how we handle enquiries.
       </p>
     </main>

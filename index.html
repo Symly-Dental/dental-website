@@ -67,9 +67,6 @@
       "@id": "https://symlydental.com/#organization",
       "name": "Symly",
       "legalName": "Symly Ltd",
-      "alternateName": [
-        "Symly Software"
-      ],
       "url": "https://symlydental.com/",
       "logo": {
         "@type": "ImageObject",
@@ -86,15 +83,37 @@
         "postalCode": "M12 6AE",
         "addressCountry": "GB"
       },
-      "areaServed": "GB"
+      "areaServed": "GB",
+      "description": "Symly Ltd is a software company in Manchester, England. It makes Symly, dental practice management software for UK dental practices.",
+      "knowsAbout": "Dental practice management software",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "17162506"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ICO registration number",
+          "value": "ZC279999"
+        }
+      ],
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/17162506",
+        "https://ico.org.uk/ESDWebPages/Entry/ZC279999"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "hello@symlydental.com",
+        "areaServed": "GB",
+        "availableLanguage": "en-GB"
+      }
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://symlydental.com/#software",
       "name": "Symly",
-      "alternateName": [
-        "Symly Software"
-      ],
       "url": "https://symlydental.com/",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Dental practice management software",
@@ -126,9 +145,6 @@
       "@id": "https://symlydental.com/#website",
       "url": "https://symlydental.com/",
       "name": "Symly",
-      "alternateName": [
-        "Symly Software"
-      ],
       "inLanguage": "en-GB",
       "publisher": {
         "@id": "https://symlydental.com/#organization"
@@ -158,7 +174,15 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does Symly work in an internet outage?",
+          "name": "What is Symly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Symly is browser-based dental practice management software for UK dental practices. It brings appointments, patient records, clinical charting, treatment planning, billing and reporting into one system. Symly Ltd, a software company in Manchester, makes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Symly work offline, in an internet outage?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, for clinical work. If your internet or Symly goes down, you can still write notes, chart, update treatment plans and move booked appointments. Your changes upload when the connection returns. New bookings, payments, messages and documents need a connection. See how Symly works in an outage."
@@ -193,7 +217,15 @@
           "name": "How does Symly protect patient data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Connections to Symly use HTTPS, and Symly runs on providers that keep information in the UK or the European Economic Area. Each practice’s records are kept apart, and roles and permissions decide what each member of staff can see. Symly records each sign-in and each access to a patient record. Staff accounts must use an authenticator app. Symly Ltd is Cyber Essentials certified and has met the standards of the NHS Data Security and Protection Toolkit. DCB0129 clinical risk management is in final implementation. Read the compliance page for the detail."
+            "text": "Connections to Symly use HTTPS, and Symly runs on providers that keep information in the UK or the European Economic Area. Each practice’s records are kept apart, and roles and permissions decide what each member of staff can see. Symly records each sign-in and each access to a patient record. Staff accounts must use an authenticator app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Symly Ltd Cyber Essentials certified, and has it met the DSPT standards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Symly Ltd is certified under Cyber Essentials, and the certificate is due for renewal on 18 November 2027. Symly Ltd has met the standards of the NHS Data Security and Protection Toolkit (DSPT) for 2026-27, and the assessment is valid to 30 June 2028. DCB0129 clinical risk management is in final implementation. The compliance page gives the certificates."
           }
         },
         {
@@ -903,7 +935,17 @@
           </div>
           <div class="faq-list">
             <details>
-              <summary>Does Symly work in an internet outage?</summary>
+              <summary>What is Symly?</summary>
+              <p>
+                Symly is browser-based dental practice management software for
+                UK dental practices. It brings appointments, patient records,
+                clinical charting, treatment planning, billing and reporting
+                into one system. Symly Ltd, a software company in Manchester,
+                makes it.
+              </p>
+            </details>
+            <details>
+              <summary>Does Symly work offline, in an internet outage?</summary>
               <p>
                 Yes, for clinical work. If your internet or Symly goes down,
                 you can still write notes, chart, update treatment plans and
@@ -949,12 +991,19 @@
                 Economic Area. Each practice’s records are kept apart, and roles
                 and permissions decide what each member of staff can see. Symly
                 records each sign-in and each access to a patient record. Staff
-                accounts must use an authenticator app. Symly Ltd is Cyber
-                Essentials certified and has met the standards of the NHS Data
-                Security and Protection Toolkit. DCB0129 clinical risk
-                management is in final implementation. Read the
-                <a href="compliance.html">compliance page</a> for the
-                detail.
+                accounts must use an authenticator app.
+              </p>
+            </details>
+            <details>
+              <summary>Is Symly Ltd Cyber Essentials certified, and has it met the DSPT standards?</summary>
+              <p>
+                Yes. Symly Ltd is certified under Cyber Essentials, and the
+                certificate is due for renewal on 18 November 2027. Symly Ltd
+                has met the standards of the NHS Data Security and Protection
+                Toolkit (DSPT) for 2026-27, and the assessment is valid to 30
+                June 2028. DCB0129 clinical risk management is in final
+                implementation. The <a href="compliance.html">compliance
+                page</a> gives the certificates.
               </p>
             </details>
             <details>
