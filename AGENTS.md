@@ -50,7 +50,8 @@ Do these steps for each change:
   H=$(shasum -a 256 styles.css | cut -c1-10); sed -i '' "s/styles\.css?v=[0-9a-f]*/styles.css?v=$H/" *.html
   ```
 
-- When a page changes, set its `<lastmod>` in `sitemap.xml` to the date of the change.
+- When a page changes, set its `<lastmod>` in `sitemap.xml` to the date of the change. Any change to the file counts.
+- The `dateModified` in the JSON-LD of a page follows a change to the visible content only.
 - When you move an asset, update its references.
 
 ## Branches and worktrees
