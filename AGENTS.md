@@ -9,15 +9,15 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page repeats the text of a Word master. The masters are in Google Drive, in `My Drive/Symly/03 Compliance & Security/05 Privacy Notices & Terms/Website`:
+The site shows three legal documents as pages. Each page repeats the text of a Word master. The masters are in Google Drive, in `My Drive/Symly/03 Compliance & Security/05 Privacy Notices & Terms/Website`. Each version of a master is its own file, named `<Name> v<version>.docx`. The file with the highest version is the newest. Never delete or overwrite an old version. These are the current masters:
 
-- `privacy.html` is the privacy notice. Its master is `Privacy Notice.docx`.
-- `complaints.html` is the complaints procedure. Its master is `Complaints Procedure.docx`.
-- `accessibility.html` is the accessibility statement. Its master is `Accessibility Statement.docx`.
+- `privacy.html` is the privacy notice. Its master is `Privacy Notice v2.1.docx`.
+- `complaints.html` is the complaints procedure. Its master is `Complaints Procedure v1.1.docx`.
+- `accessibility.html` is the accessibility statement. Its master is `Accessibility Statement v1.0.docx`.
 
 To change a legal document, do these steps:
 
-1. Change the text of the Word master first.
+1. Save the Word master as a new file with the next version in its name. Change the text in the new file.
 2. In the master, set the "Last updated" date and update the "Document control" and "Version history" tables.
 3. Get the owner to approve the new version in the master.
 4. Make the page repeat the same text, sentence for sentence.
