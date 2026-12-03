@@ -82,14 +82,11 @@ Ask the user before each destructive action. Do it only after a clear yes, or wh
 
 ## Writing
 
-Write docs, code comments, commit messages and PR descriptions in ASD-STE100 Simplified Technical English:
+Write docs, code comments, commit messages and PR descriptions as a TLDR:
 
-- Write one topic in each sentence.
-- Keep instructions to 20 words or fewer, and descriptions to 25 words or fewer.
-- Use the active voice and simple tenses.
-- Use each word with one meaning only. Give a technical name its meaning the first time you use it.
-- Do not leave out "a", "an" or "the".
-- Put steps in a list, with one instruction in each step.
+- Give only the short summary: what it is, what it does, or what changed.
+- Leave out background, history and detail that the reader does not need.
+- Add more detail only when someone asks for it.
 
 Code, commands, file names and page copy are not in this rule.
 
