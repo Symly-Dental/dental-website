@@ -650,8 +650,8 @@ p {
   stroke-linejoin: round;
 }
 .tour-tooth-planned {
-  fill: #fde2e2;
-  stroke: #b91c1c;
+  fill: var(--purple-light);
+  stroke: var(--purple);
   stroke-width: 1.5;
 }
 .tour-tooth-numbers {
