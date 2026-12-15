@@ -14,7 +14,7 @@ Symly brings appointments, patient records, clinical charting, treatment plannin
 
 - Appointment diary: day, week, month and list views. Staff drag an appointment to move it.
 - Patient records: details, alerts, tags, recalls and documents.
-- Charting and treatment plans: dental chart, BPE, periodontal charting, clinical notes and treatment plans.
+- Charting and treatment plans: dental chart, BPE, periodontal charting, clinical notes, which clinicians can type or dictate, and treatment plans.
 - Billing and payment plans: ledger, deposits, statements and instalments.
 - Email and SMS: templates, automatic confirmations and reminders.
 - Reports and recalls: recalls, debtors, cancellations and surgery time.
@@ -30,7 +30,7 @@ Symly brings appointments, patient records, clinical charting, treatment plannin
 - Clinical work keeps going in an internet outage, and when Symly itself cannot be reached.
 - Signed-in clinicians can write clinical notes, update the dental chart, record BPE and periodontal findings, change treatment plans, write prescriptions and move booked appointments.
 - Changes upload in the order staff made them when the connection returns. If a change cannot apply, Symly lists it for the team to review.
-- New bookings, payments, messages and documents need a connection. Staff must be signed in before the outage starts.
+- New bookings, payments, messages, documents and dictation need a connection. Staff must be signed in before the outage starts.
 
 ## Switching to Symly
 
