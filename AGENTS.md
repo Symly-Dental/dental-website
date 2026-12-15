@@ -94,7 +94,7 @@ Code, commands, file names and page copy are not in this rule.
 
 - Use the CSS variables and shared styles that exist. Do not make new ones for the same purpose.
 - Keep the warm paper, plum and mint palette, the system fonts and the responsive product illustrations consistent.
-- Use `assets/symly-logo-512.png` for the brand mark in the header and footer, and `assets/symly-wordmark.svg` for the wordmark. `favicon.svg` is the browser icon. Keep other artwork in `assets/`.
+- Use `assets/symly-logo-512.png` for the brand mark in the header and footer, and `assets/symly-wordmark.svg` for the wordmark. `favicon.svg` is the browser icon and the mark in the illustration on `index.html`. Keep other artwork in `assets/`.
 - When you edit `assets/symly-dental-social.svg`, generate the 1200×630 sharing PNG again.
 - Keep illustrations true to the app, and use fictional data only. Never include secrets or real patient data.
 - The primary action is "Book a demo" through `hello@symlydental.com`. Pricing is by enquiry.
