@@ -15,7 +15,7 @@
     <link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
     <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="styles.css?v=d42de43f9d">
+    <link rel="stylesheet" href="styles.css?v=1e4735198e">
     <meta name="theme-color" content="#69458f">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:type" content="website">
@@ -353,126 +353,77 @@
                 <div
                   class="tour-panel"
                   role="img"
-                  aria-label="Simplified Symly appointment diary in the day view: three clinicians, five appointments, the free time between them and a lunch break. Fictional example data."
+                  aria-label="Simplified Symly appointment diary for Monday: three clinicians, five appointments, the free time between them and a lunch break. Fictional example data."
                 >
-                  <p class="tour-title"><b>Appointments</b> See each clinician, each appointment and the free time</p>
-                  <div class="tour-toolbar">
-                    <span class="tour-segments"
-                      ><b>Day</b><span>Week</span><span>Month</span
-                      ><span>List</span></span
-                    ><span class="tour-actions"
-                      ><span class="tour-action tour-action-quiet">Callback</span
-                      ><span class="tour-action">+ Appointment</span
-                      ><span class="tour-action tour-action-extra">Queue</span></span
-                    >
+                  <div class="tour-head">
+                    <b class="tour-heading">Appointments</b
+                    ><span class="tour-chip">Mon 9 Nov · Today</span
+                    ><span class="tour-action">+ Appointment</span>
                   </div>
-                  <div class="dash-panel">
-                    <p class="tour-diary-date">
-                      <span>All clinicians</span
-                      ><span class="tour-date-strip"
-                        ><span>-1d</span><b>Mon 9 Nov 2026<small>Today</small></b
-                        ><span>+1d</span></span
-                      ><span>Working hours</span>
-                    </p>
-                    <div class="tour-diary">
-                      <b></b><b>Alex Patel</b><b>Maya Shah</b><b>Sonia Iqbal</b>
-                      <time>09:00</time>
-                      <span
-                        ><span class="tour-appt purple-block"><b>Mason Shah</b><small>09:00 · 30 min</small><small>Examination</small></span></span
-                      >
-                      <span><small class="tour-free">30 min</small></span>
-                      <span class="tour-closed"></span>
-                      <time>09:30</time>
-                      <span><small class="tour-free">30 min</small></span>
-                      <span
-                        ><span class="tour-appt blue-block tour-appt-long"><b>Amara Bennett</b><small>09:30 · 60 min</small><small>Consultation</small></span></span
-                      >
-                      <span class="tour-closed"></span>
-                      <time>10:00</time>
-                      <span
-                        ><span class="tour-appt green-block"><b>Grace Hughes</b><small>10:00 · 30 min</small><small>Hygiene</small></span></span
-                      >
-                      <span></span>
-                      <span><small class="tour-free">30 min</small></span>
-                      <time>10:30</time>
-                      <span><small class="tour-free">1 h 30 min</small></span>
-                      <span><small class="tour-free">30 min</small></span>
-                      <span
-                        ><span class="tour-appt blue-block tour-appt-long"><b>Chloe Davies</b><small>10:30 · 60 min</small><small>Check-up</small></span></span
-                      >
-                      <time>11:00</time>
-                      <span></span>
-                      <span
-                        ><span class="tour-appt purple-block"><b>Olivia Hart</b><small>11:00 · 30 min</small><small>Review</small></span></span
-                      >
-                      <span></span>
-                      <time>11:30</time>
-                      <span></span>
-                      <span><small class="tour-free">30 min</small></span>
-                      <span><small class="tour-free">30 min</small></span>
-                      <time>12:00</time>
-                      <span class="tour-lunch"><small>Lunch</small></span>
-                      <span class="tour-lunch"><small>Lunch</small></span>
-                      <span class="tour-lunch"><small>Lunch</small></span>
-                    </div>
+                  <div class="dash-panel tour-diary">
+                    <b></b><b><i class="avatar">AP</i>Alex Patel</b><b><i class="avatar">MS</i>Maya Shah</b><b><i class="avatar">SI</i>Sonia Iqbal</b>
+                    <time>09:00</time>
+                    <span><span class="tour-appt purple-block"><b>Mason Shah</b>Examination</span></span>
+                    <span></span>
+                    <span class="tour-closed"></span>
+                    <time>09:30</time>
+                    <span></span>
+                    <span><span class="tour-appt blue-block tour-appt-long"><b>Amara Bennett</b>Consultation</span></span>
+                    <span class="tour-closed"></span>
+                    <time>10:00</time>
+                    <span><span class="tour-appt green-block"><b>Grace Hughes</b>Hygiene</span></span>
+                    <span></span>
+                    <span></span>
+                    <time>10:30</time>
+                    <span></span>
+                    <span></span>
+                    <span><span class="tour-appt blue-block tour-appt-long"><b>Chloe Davies</b>Check-up</span></span>
+                    <time>11:00</time>
+                    <span></span>
+                    <span><span class="tour-appt purple-block"><b>Olivia Hart</b>Review</span></span>
+                    <span></span>
+                    <time>12:00</time>
+                    <span class="tour-lunch">Lunch</span>
+                    <span class="tour-lunch">Lunch</span>
+                    <span class="tour-lunch">Lunch</span>
                   </div>
                 </div>
                 <div
                   class="tour-panel"
                   role="img"
-                  aria-label="Simplified Symly patient record on the Clinical tab: the full dental chart and a treatment plan with two planned items. Fictional example data."
+                  aria-label="Simplified Symly patient record on the Clinical tab: part of the dental chart with tooth 12 marked, and a treatment plan with two planned items. Fictional example data."
                 >
-                  <p class="tour-title"><b>Patient record</b> Chart teeth and plan treatment</p>
-                  <div class="tour-record">
-                    <div class="tour-patient">
-                      <span class="avatar">MS</span
-                      ><span
-                        ><strong>Mr Mason Shah<i class="tour-alert">✚</i></strong
-                        ><small>50 years · 28/01/1976 · <b>Private</b> · #12348</small></span
-                      ><span class="tour-note"></span
-                      ><span class="tour-status"
-                        ><small>Status</small><b>Arrived</b></span
-                      ><span class="tour-balance"
-                        ><small>Balance</small><b class="tour-debit">-£50.00</b></span
-                      >
-                    </div>
-                    <div class="tour-record-tabs"><span>Overview</span><span>Medical</span><b>Clinical</b><span>Appointments</span><span>Documents</span><span>Comms</span><span>Billing</span><span>Memo</span></div>
-                    <div class="tour-toolbar">
-                      <span class="tour-segments tour-clinical-tabs"
-                        ><span>BPE</span><b>Dental chart</b
-                        ><span>Periodontal</span><span>Imaging</span
-                        ><span>Misc</span><span>Notes</span></span
-                      >
-                    </div>
+                  <div class="dash-panel tour-patient">
+                    <i class="avatar">MS</i
+                    ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
+                    ><span class="tour-chip">Arrived</span>
                   </div>
+                  <p class="tour-tabs"><span>Overview</span><span>Medical</span><b>Clinical</b><span>Billing</span></p>
                   <div class="dash-panel tour-chart">
-                    <img
-                      src="assets/clinical-dental-chart.svg"
-                      alt=""
-                      width="813"
-                      height="113"
-                    >
+                    <p class="tour-card-head"><b>Dental chart</b><small>Front teeth</small></p>
+                    <svg class="tour-teeth" viewBox="0 0 312 132" aria-hidden="true">
+                      <defs>
+                        <g id="tour-tooth"><polygon points="2,2 2,48 12,30 12,22"/><polygon points="48,2 48,48 38,30 38,22"/><polygon points="2,2 48,2 38,22 12,22"/><polygon points="2,48 48,48 38,30 12,30"/><rect x="12" y="22" width="26" height="8" rx="1"/></g>
+                      </defs>
+                      <g class="tour-tooth-row">
+                        <use href="#tour-tooth" x="2" y="14"/><use href="#tour-tooth" x="52" y="14"/><use href="#tour-tooth" x="102" y="14"/>
+                        <use href="#tour-tooth" x="160" y="14"/><use href="#tour-tooth" x="210" y="14"/><use href="#tour-tooth" x="260" y="14"/>
+                        <use href="#tour-tooth" x="2" y="68"/><use href="#tour-tooth" x="52" y="68"/><use href="#tour-tooth" x="102" y="68"/>
+                        <use href="#tour-tooth" x="160" y="68"/><use href="#tour-tooth" x="210" y="68"/><use href="#tour-tooth" x="260" y="68"/>
+                      </g>
+                      <rect class="tour-tooth-planned" x="64" y="36" width="26" height="8" rx="1"/>
+                      <g class="tour-tooth-numbers">
+                        <text x="27" y="9">13</text><text x="77" y="9">12</text><text x="127" y="9">11</text>
+                        <text x="185" y="9">21</text><text x="235" y="9">22</text><text x="285" y="9">23</text>
+                        <text x="27" y="130">43</text><text x="77" y="130">42</text><text x="127" y="130">41</text>
+                        <text x="185" y="130">31</text><text x="235" y="130">32</text><text x="285" y="130">33</text>
+                      </g>
+                    </svg>
                   </div>
-                  <div class="dash-panel tour-plans">
-                    <div class="tour-toolbar">
-                      <span class="tour-plan-group"
-                        ><span>Base chart</span><span>Treatments</span></span
-                      ><b>Plans</b><span>+</span>
-                    </div>
-                    <div class="tour-table tour-plan">
-                      <p class="tour-table-head">
-                        <span>Tooth</span><span>Restorative plan</span
-                        ><span>Private · Draft</span>
-                      </p>
-                      <p>
-                        <span>12</span><span>Composite Filling</span
-                        ><span><em class="pending">Planned</em></span>
-                      </p>
-                      <p>
-                        <span>–</span><span>Scale and Polish</span
-                        ><span><em class="pending">Planned</em></span>
-                      </p>
-                    </div>
+                  <div class="dash-panel tour-list">
+                    <p class="tour-card-head"><b>Treatment plan</b><small>Private · Draft</small></p>
+                    <p><span class="tour-tooth-tag">12</span><span>Composite filling</span><em class="pending">Planned</em></p>
+                    <p><span class="tour-tooth-tag">–</span><span>Scale and polish</span><em class="pending">Planned</em></p>
                   </div>
                 </div>
                 <div
@@ -480,108 +431,43 @@
                   role="img"
                   aria-label="Simplified Symly patient ledger: a treatment charge of £150, a payment of £100 and a balance of £50 to pay. Fictional example data."
                 >
-                  <p class="tour-title"><b>Billing</b> See each charge, each payment and the balance</p>
-                  <div class="tour-record">
-                    <div class="tour-patient">
-                      <span class="avatar">MS</span
-                      ><span
-                        ><strong>Mr Mason Shah<i class="tour-alert">✚</i></strong
-                        ><small>50 years · 28/01/1976 · <b>Private</b> · #12348</small></span
-                      ><span class="tour-note"></span
-                      ><span class="tour-status"
-                        ><small>Status</small><b>Arrived</b></span
-                      ><span class="tour-balance"
-                        ><small>Balance</small><b class="tour-debit">-£50.00</b></span
-                      >
-                    </div>
-                    <div class="tour-record-tabs"><span>Overview</span><span>Medical</span><span>Clinical</span><span>Appointments</span><span>Documents</span><span>Comms</span><b>Billing</b><span>Memo</span></div>
-                    <div class="tour-toolbar">
-                      <span class="tour-segments"
-                        ><b>Ledger</b><span>Payment plans</span></span
-                      ><span class="tour-actions"
-                        ><span class="tour-action tour-action-quiet">▾ More</span
-                        ><span class="tour-action">Record payment</span></span
-                      >
-                    </div>
+                  <div class="dash-panel tour-patient">
+                    <i class="avatar">MS</i
+                    ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
+                    ><span class="tour-action">Record payment</span>
                   </div>
-                  <div class="dash-panel tour-table tour-ledger">
-                    <p class="tour-table-head">
-                      <span>Entry</span><span></span><span></span
-                      ><span>Amount</span><span>Balance</span>
-                    </p>
-                    <p>
-                      <span>09/11/2026 10:05<small>Alex Patel</small></span
-                      ><span><em>Payment</em></span
-                      ><span>Payment received<small>Card · RCPT-001</small></span
-                      ><span class="tour-credit">+£100.00</span
-                      ><span class="tour-debit">-£50.00</span>
-                    </p>
-                    <p>
-                      <span>09/11/2026 09:30<small>Alex Patel</small></span
-                      ><span><em class="pending">Treatment charge</em></span
-                      ><span>Examination and Scale and Polish<small>CHG-001</small><mark>£50.00 unpaid</mark></span
-                      ><span>-£150.00</span
-                      ><span class="tour-debit">-£150.00</span>
-                    </p>
-                    <p class="tour-table-total tour-table-end">
-                      Balance now <b class="tour-debit">-£50.00</b>
-                    </p>
+                  <p class="tour-tabs"><span>Overview</span><span>Medical</span><span>Clinical</span><b>Billing</b></p>
+                  <div class="tour-stats">
+                    <div><small>Charged</small><strong>£150.00</strong></div>
+                    <div><small>Paid</small><strong class="tour-credit">£100.00</strong></div>
+                    <div class="tour-stat-due"><small>Balance</small><strong class="tour-debit">-£50.00</strong></div>
+                  </div>
+                  <div class="dash-panel tour-list">
+                    <p class="tour-card-head"><b>Ledger</b><small>Mon 9 Nov</small></p>
+                    <p><em>Payment</em><span>Card payment<small>10:05</small></span><b class="tour-credit">+£100.00</b></p>
+                    <p><em class="pending">Charge</em><span>Examination, scale and polish<small>09:30</small></span><b>-£150.00</b></p>
                   </div>
                 </div>
                 <div
                   class="tour-panel"
                   role="img"
-                  aria-label="Simplified Symly recalls report: two recalls due, grouped by days overdue, and a table with the recall type, the due date and the days overdue. Fictional example data."
+                  aria-label="Simplified Symly recalls report: two recalls due, grouped by days overdue, and the two patients with their recall type and days overdue. Fictional example data."
                 >
-                  <p class="tour-title"><b>Reports</b> Find the patients who are overdue for a recall</p>
-                  <div class="tour-record-tabs"><span>Team</span><span>Operations</span><b>Reports</b><span>Analytics</span><span>Settings</span></div>
-                  <div class="tour-report">
-                    <div class="tour-report-list">
-                      <small>PATIENT RECORDS</small><span>Patients</span
-                      ><small>APPOINTMENTS</small><span>Attendance issues</span
-                      ><span>Cancellations</span><b>Recalls</b
-                      ><small>CLINICAL</small><span>Open treatment plans</span
-                      ><span>Clinical notes to complete</span
-                      ><small>FINANCIAL</small><span>Payment allocations</span
-                      ><span>Transaction ledger</span
-                      ><span>Surgery time analysis</span
-                      ><span>Open transactions</span
-                      ><small>DEBT MANAGEMENT</small><span>Debtors</span>
-                    </div>
-                    <div>
-                      <div class="tour-toolbar">
-                        <b class="tour-report-title">Recalls</b
-                        ><span class="tour-action tour-action-quiet">Filters</span>
-                      </div>
-                      <div class="tour-stats">
-                        <div>
-                          <strong class="tour-debit">2</strong
-                          ><span>Recalls due</span>
-                        </div>
-                        <div><strong>1</strong><span>Up to 30 days</span></div>
-                        <div><strong>1</strong><span>31 to 90 days</span></div>
-                        <div><strong>0</strong><span>Over 90 days</span></div>
-                      </div>
-                      <div class="dash-panel tour-table tour-recalls">
-                        <p class="tour-table-head">
-                          <span>Patient</span><span>Recall</span
-                          ><span>Recall due</span><span>Days overdue</span>
-                        </p>
-                        <p>
-                          <span>Noah Patel</span
-                          ><span>Dentist examination</span
-                          ><span>10/09/2026</span><span>60</span>
-                        </p>
-                        <p>
-                          <span>Isaac Ali</span
-                          ><span>Hygienist appointment</span
-                          ><span>10/10/2026</span><span>30</span>
-                        </p>
-                        <p class="tour-table-total tour-table-end">
-                          <small>Showing 2 of 2 recalls</small><span>Export all 2 rows</span>
-                        </p>
-                      </div>
-                    </div>
+                  <div class="tour-head">
+                    <b class="tour-heading">Recalls</b
+                    ><span class="tour-chip">Reports</span
+                    ><span class="tour-action">Export</span>
+                  </div>
+                  <div class="tour-stats tour-stats-four">
+                    <div class="tour-stat-due"><small>Due</small><strong class="tour-debit">2</strong></div>
+                    <div><small>Up to 30 days</small><strong>1</strong></div>
+                    <div><small>31 to 90 days</small><strong>1</strong></div>
+                    <div><small>Over 90 days</small><strong>0</strong></div>
+                  </div>
+                  <div class="dash-panel tour-list">
+                    <p class="tour-card-head"><b>Overdue recalls</b><small>2 patients</small></p>
+                    <p><i class="avatar">NP</i><span>Noah Patel<small>Dentist examination</small></span><em class="tour-late">60 days</em></p>
+                    <p><i class="avatar">IA</i><span>Isaac Ali<small>Hygienist appointment</small></span><em class="tour-late">30 days</em></p>
                   </div>
                 </div>
               </div>
