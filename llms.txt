@@ -65,6 +65,7 @@ Symly brings appointments, patient records, clinical charting, treatment plannin
 ## Pages
 
 - [Home](https://symlydental.com/): what Symly does, how it works in an outage, and frequently asked questions
+- [One Monday with Symly](https://symlydental.com/flow.html): a fictional practice day through the practice workspace, check-in kiosk, forms tablet, Symly Bridge and patient portal
 - [About Symly](https://symlydental.com/about.html): the company, what Symly does and how to contact Symly Ltd
 - [Compliance](https://symlydental.com/compliance.html): Cyber Essentials, the DSPT, DCB0129 and how to report a security concern
 - [Privacy notice](https://symlydental.com/privacy.html)
