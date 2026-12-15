@@ -862,6 +862,7 @@ p {
 .inline-link {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 10px;
   font-size: 13px;
   font-weight: 700;
@@ -873,7 +874,6 @@ p {
   text-decoration: underline;
 }
 .flow-link {
-  min-height: 44px;
   margin-top: 12px;
   font-size: 16px;
   text-decoration: underline;
@@ -1275,6 +1275,24 @@ p {
   overflow-x: auto;
   margin-block: 24px;
 }
+.table-scroll::before,
+.flow-diary-scroll::before {
+  display: none;
+  content: "Swipe to see more \2192" / "";
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .table-scroll::before {
+    display: block;
+  }
+}
+@media (max-width: 720px) {
+  .flow-diary-scroll::before {
+    display: block;
+  }
+}
 .page-content table {
   width: 100%;
   min-width: 560px;
@@ -1637,17 +1655,8 @@ p {
   display: inline-block;
 }
 .flow-intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px 64px;
-  margin: 40px 0 48px;
-}
-.flow-intro p {
-  flex: 1 1 420px;
   max-width: 660px;
-  margin: 0;
+  margin: 40px 0 48px;
   font-size: 22px;
   line-height: 1.4;
 }
