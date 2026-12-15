@@ -161,7 +161,7 @@ summary:focus-visible,
   height: 18px;
 }
 .button-small {
-  min-height: 43px;
+  min-height: 44px;
   padding: 0 17px;
   font-size: 12px;
   white-space: nowrap;
@@ -2250,12 +2250,15 @@ p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 4px 24px;
-    padding: 0 16px 12px;
+    gap: 0 24px;
+    padding: 0 16px 6px;
     font-size: 14px;
   }
   .mobile-nav a {
-    padding: 6px;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 6px;
   }
   .nav-wrap {
     min-height: 72px;
@@ -2365,7 +2368,7 @@ p {
     gap: 0;
   }
   .button-small {
-    min-height: 40px;
+    min-height: 44px;
     padding-inline: 13px;
     font-size: 12px;
     gap: 9px;
@@ -2375,8 +2378,8 @@ p {
     height: 14px;
   }
   .mobile-nav {
-    gap: 4px 12px;
-    padding: 0 20px 10px;
+    gap: 0 12px;
+    padding: 0 20px 4px;
   }
   .hero {
     padding-top: 40px;
