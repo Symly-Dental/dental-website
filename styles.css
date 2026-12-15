@@ -354,8 +354,8 @@ p {
   width: 20px;
   background: var(--purple);
 }
-/* A device with a pointer slides the screens on its own. */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+/* The screens slide on their own unless the visitor asks for less motion. */
+@media (prefers-reduced-motion: no-preference) {
   .tour-panel + .tour-panel {
     visibility: visible;
   }
@@ -378,23 +378,55 @@ p {
   .tour-dots label::before {
     animation: tour-dot 28s step-end infinite;
   }
-  .tour-dots label:nth-of-type(2)::before {
+  /* The active dot fills while its screen shows. */
+  .tour-dots label::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 4px;
+    width: 0;
+    height: 8px;
+    margin-top: -4px;
+    border-radius: 999px;
+    background: var(--purple);
+    animation: tour-dot-fill 28s linear infinite;
+  }
+  .tour-dots label:nth-of-type(2)::before,
+  .tour-dots label:nth-of-type(2)::after {
     animation-delay: -21s;
   }
-  .tour-dots label:nth-of-type(3)::before {
+  .tour-dots label:nth-of-type(3)::before,
+  .tour-dots label:nth-of-type(3)::after {
     animation-delay: -14s;
   }
-  .tour-dots label:nth-of-type(4)::before {
+  .tour-dots label:nth-of-type(4)::before,
+  .tour-dots label:nth-of-type(4)::after {
     animation-delay: -7s;
   }
-  .product-stage:hover .tour-dots label::before {
+  .product-stage:hover .tour-dots label::before,
+  .product-stage:hover .tour-dots label::after {
     animation-play-state: paused;
+  }
+  .product-stage:has(.tour-dots input:checked) .tour-dots label::after {
+    display: none;
+  }
+}
+@keyframes tour-dot-fill {
+  0% {
+    width: 0;
+  }
+  24.9% {
+    width: 20px;
+  }
+  25%,
+  100% {
+    width: 0;
   }
 }
 @keyframes tour-dot {
   0% {
     width: 20px;
-    background: var(--purple);
+    background: #d6cdf5;
   }
   25% {
     width: 8px;
@@ -768,6 +800,7 @@ p {
   margin: -10px 0 -10px -8px;
 }
 .tour-dots label {
+  position: relative;
   display: grid;
   place-items: center;
   min-width: 28px;
