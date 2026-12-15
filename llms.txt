@@ -8,7 +8,7 @@ Symly brings appointments, patient records, clinical charting, treatment plannin
 
 - Symly is for private dental practices across the UK.
 - Reception, clinicians and practice managers work from the same patient record.
-- NHS claims are coming soon. NHS claims for England and Wales come first, and Scotland and Northern Ireland are to follow. Symly is built for the NHS Dental Services Portal (NHSDSP), which replaces WebEDI, the old NHS claims system. Claims are not available yet.
+- NHS claims are coming soon. NHS claims for England, Wales and the Isle of Man come first, and Scotland and Northern Ireland are to follow. Symly is built for the NHS Dental Services Portal (NHSDSP), which replaces WebEDI, the old NHS claims system. Claims are not available yet.
 
 ## What Symly does
 
