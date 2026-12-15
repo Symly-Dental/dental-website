@@ -2131,30 +2131,6 @@ p {
   border-top: 1px solid var(--line);
   font-weight: 600;
 }
-.flow-faqs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
-  gap: 56px 80px;
-}
-.flow-faqs details:first-of-type {
-  border-top: 1px solid #d5d1e8;
-}
-.flow-faqs h2 {
-  font-size: clamp(34px, 3.4vw, 48px);
-}
-.flow-standards {
-  margin: 0;
-}
-.flow-standards div {
-  padding: 16px 0;
-  border-top: 1px solid var(--line);
-}
-.flow-standards dt {
-  font-weight: 700;
-}
-.flow-standards dd {
-  margin: 0;
-}
 .demo-card.flow-cta {
   display: block;
 }
