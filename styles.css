@@ -285,8 +285,7 @@ p {
 .product-stage {
   position: relative;
   padding: 27px 22px 0;
-  background: var(--purple);
-  border: 1px solid #5b34d6;
+  background: #463c82;
   border-radius: 48px 8px 8px 8px;
 }
 .product-stage::before {
