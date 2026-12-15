@@ -285,7 +285,7 @@ p {
 .product-stage {
   position: relative;
   padding: 27px 22px 0;
-  background: #463c82;
+  background: #ddd6f8;
   border-radius: 48px 8px 8px 8px;
 }
 .product-stage::before {
@@ -308,7 +308,7 @@ p {
   border: 1px solid #dad4f3;
   border-radius: 10px;
   background: #fff;
-  box-shadow: 0 12px 32px #1a0d5233;
+  box-shadow: 0 12px 32px #1a0d521f;
 }
 .window-bar {
   display: flex;
@@ -829,7 +829,7 @@ p {
   gap: 12px;
   margin-top: 18px;
   font-size: 12px;
-  color: #ebe6fe;
+  color: var(--muted);
 }
 .product-caption > span {
   display: flex;
@@ -847,16 +847,16 @@ p {
   width: 16px;
   height: 16px;
   margin: 0;
-  accent-color: #4df0b0;
+  accent-color: var(--purple);
 }
 .tour-pause input:focus-visible {
-  outline: 3px solid #4df0b0;
+  outline: 3px solid var(--purple);
   outline-offset: 2px;
 }
 .product-caption i {
   width: 6px;
   height: 6px;
-  background: #4df0b0;
+  background: var(--purple);
   border-radius: 50%;
 }
 .inline-link {
@@ -1083,8 +1083,6 @@ p {
 .demo-card .button:hover {
   background: #8af7cc;
 }
-.product-stage a:focus-visible,
-.tour-track:focus-visible,
 .demo-card a:focus-visible {
   outline-color: #4df0b0;
 }
