@@ -53,7 +53,8 @@ figure {
 a:focus-visible,
 summary:focus-visible,
 .tour-track:focus-visible,
-.table-scroll:focus-visible {
+.table-scroll:focus-visible,
+.flow-diary-scroll:focus-visible {
   outline: 3px solid var(--purple);
   outline-offset: 5px;
 }
@@ -1794,10 +1795,6 @@ p {
   margin-top: 30px;
   overflow-x: auto;
 }
-.flow-diary-scroll:focus-visible {
-  outline: 3px solid var(--purple);
-  outline-offset: 5px;
-}
 .flow-diary {
   width: 100%;
   min-width: 600px;
@@ -1819,7 +1816,7 @@ p {
 .flow-diary tbody tr {
   height: 56px;
 }
-.flow-diary thead td,
+.flow-diary thead th:first-child,
 .flow-diary tbody th {
   width: 80px;
 }
@@ -2155,7 +2152,7 @@ p {
 .demo-card.flow-cta {
   display: block;
 }
-.demo-card p a {
+.flow-cta p a {
   color: #4df0b0;
   font-weight: 600;
   text-decoration: underline;
@@ -2469,7 +2466,7 @@ p {
   .demo-card {
     padding: 32px 25px;
     border-top-right-radius: 38px;
-    box-shadow: 5px 5px 0 var(--mint);
+    box-shadow: 5px 5px 0 #4df0b0;
   }
   .demo-agenda > div {
     gap: 15px;

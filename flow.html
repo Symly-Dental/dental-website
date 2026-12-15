@@ -12,7 +12,7 @@
     <link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
     <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="styles.css?v=ef3929edbf">
+    <link rel="stylesheet" href="styles.css?v=2004253b3e">
     <meta name="theme-color" content="#69458f">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:type" content="website">
@@ -181,7 +181,7 @@
               <div class="flow-diary-scroll" tabindex="0" role="region" aria-label="Example diary">
                 <table class="flow-diary" aria-labelledby="diary-note" data-nosnippet>
                   <thead>
-                    <tr><td></td><th scope="col">Alex Patel</th><th scope="col">Maya Shah</th><th scope="col">Sonia Iqbal</th></tr>
+                    <tr><th scope="col"><span class="visually-hidden">Time</span></th><th scope="col">Alex Patel</th><th scope="col">Maya Shah</th><th scope="col">Sonia Iqbal</th></tr>
                   </thead>
                   <tbody>
                     <tr><th scope="row">09:00</th><td class="booked"><strong>Mason Shah</strong> Examination</td><td></td><td class="blocked" rowspan="2"><span class="visually-hidden">Unavailable</span></td></tr>
@@ -204,7 +204,7 @@
               <div class="flow-split">
               <div class="flow-text">
                 <h2>Mason checks in</h2>
-                <p>A date of birth and the first letter of a surname are enough. The kiosk finds today’s appointment and marks it Arrived in the diary.</p>
+                <p>Mason enters a date of birth and the first letter of the surname. The kiosk finds today’s appointment and marks it Arrived in the diary.</p>
               </div>
                 <figure class="flow-kiosk" role="img" aria-label="Check-in kiosk asking Mason to confirm a 9:00am appointment with Alex Patel" data-nosnippet>
                   <div class="flow-kiosk-screen" aria-hidden="true">
@@ -274,7 +274,7 @@
                 <h2>Mason pays at the desk</h2>
                 <p>The ledger shows the charge, the payment and what is left. Deposits, statements and instalment plans live here too.</p>
               </div>
-                <table class="flow-ledger" data-nosnippet>
+                <table class="flow-ledger" aria-label="Mason Shah’s account" data-nosnippet>
                   <thead><tr><th scope="col">Mason Shah</th><th scope="col">Amount</th></tr></thead>
                   <tbody><tr><th scope="row">Treatment charge</th><td>-£150.00</td></tr><tr><th scope="row">Card payment</th><td>+£100.00</td></tr><tr class="flow-total"><th scope="row">Balance now</th><td>-£50.00</td></tr></tbody>
                 </table>
@@ -293,8 +293,9 @@
               <p class="flow-outage-lead">
                 Signed-in clinicians keep writing notes, charting, changing
                 treatment plans, writing prescriptions and moving booked
-                appointments. Symly prepared the day in the background. Staff
-                must be signed in before the outage starts.
+                appointments. While staff are signed in, Symly prepares the day
+                in the background. Staff must be signed in before the outage
+                starts.
               </p>
               <p class="flow-outage-wait">
                 New bookings, payments, messages and documents wait for the
@@ -340,8 +341,8 @@
                 <h2>The manager looks back</h2>
                 <p>Reports show overdue recalls, debtors, cancellations and surgery time. CQC evidence and the audit log sit beside them.</p>
               </div>
-                <table class="flow-ledger" data-nosnippet>
-                  <thead><tr><th scope="col">Recalls due</th><th scope="col">Days overdue</th></tr></thead>
+                <table class="flow-ledger" aria-label="Recalls due" data-nosnippet>
+                  <thead><tr><th scope="col">Patient and recall</th><th scope="col">Days overdue</th></tr></thead>
                   <tbody><tr><th scope="row">Noah Patel, dentist examination</th><td>60</td></tr><tr><th scope="row">Isaac Ali, hygienist appointment</th><td>30</td></tr></tbody>
                 </table>
               </div>
