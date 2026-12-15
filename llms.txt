@@ -22,7 +22,7 @@ Symly brings appointments, patient records, clinical charting, treatment plannin
 - Practice oversight: surgery checklists, CQC evidence and an audit log.
 - Patient portal: patients sign in with a secure email link. They see their appointments, request a new one, complete forms and download documents.
 - Forms tablet: patients read and sign a medical history, a consent form or a treatment plan on a paired tablet. The answers go into the patient record.
-- Check-in kiosk: patients enter their date of birth and the first letter of their surname. The kiosk marks the appointment Arrived in the diary. It shows no patient details.
+- Check-in kiosk: patients enter their date of birth and the first letter of their surname. The kiosk shows their first name, appointment time and clinician. When they confirm, it marks the appointment Arrived in the diary.
 - Imaging and documents: Symly Bridge is an optional Windows app. It watches the folder that the X-ray, scanner or camera software saves to. New files go to a holding area in Symly, and staff file each one under the right patient. Staff can also upload images and documents in the browser.
 
 ## Works in an internet outage
