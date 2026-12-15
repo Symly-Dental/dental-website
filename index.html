@@ -15,7 +15,7 @@
     <link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
     <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="styles.css?v=729e67ca88">
+    <link rel="stylesheet" href="styles.css?v=44f2ff6e8d">
     <meta name="theme-color" content="#69458f">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:type" content="website">
@@ -390,12 +390,14 @@
                   role="img"
                   aria-label="Simplified Symly patient record on the Clinical tab: part of the dental chart with tooth 12 marked, and a treatment plan with two planned items. Fictional example data."
                 >
-                  <div class="dash-panel tour-patient">
-                    <i class="avatar">MS</i
-                    ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
-                    ><span class="tour-chip">Arrived</span>
+                  <div class="dash-panel tour-record">
+                    <div class="tour-patient">
+                      <i class="avatar">MS</i
+                      ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
+                      ><span class="tour-chip">Arrived</span>
+                    </div>
+                    <p class="tour-tabs"><span>Overview</span><span>Medical</span><b>Clinical</b><span>Billing</span></p>
                   </div>
-                  <p class="tour-tabs"><span>Overview</span><span>Medical</span><b>Clinical</b><span>Billing</span></p>
                   <div class="dash-panel tour-chart">
                     <p class="tour-card-head"><b>Dental chart</b></p>
                     <svg class="tour-teeth" viewBox="0 0 312 132" aria-hidden="true">
@@ -428,16 +430,19 @@
                   role="img"
                   aria-label="Simplified Symly patient ledger: a treatment charge of £150, a payment of £100 and a balance of £50 to pay. Fictional example data."
                 >
-                  <div class="dash-panel tour-patient">
-                    <i class="avatar">MS</i
-                    ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
-                    ><span class="tour-balance"><small>Balance</small><b class="tour-debit">-£50.00</b></span>
+                  <div class="dash-panel tour-record">
+                    <div class="tour-patient">
+                      <i class="avatar">MS</i
+                      ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
+                      ><span class="tour-balance"><small>Balance</small><b class="tour-debit">-£50.00</b></span>
+                    </div>
+                    <p class="tour-tabs"><span>Overview</span><span>Medical</span><span>Clinical</span><b>Billing</b></p>
                   </div>
-                  <p class="tour-tabs"><span>Overview</span><span>Medical</span><span>Clinical</span><b>Billing</b></p>
-                  <div class="dash-panel tour-list">
-                    <p class="tour-card-head"><b>Ledger</b><span class="tour-action">Record payment</span></p>
+                  <div class="dash-panel tour-list tour-ledger">
+                    <p class="tour-card-head"><span class="tour-tabs"><b>Ledger</b><span>Payment plans</span></span><span class="tour-action">Record payment</span></p>
+                    <p class="tour-row-head"><span>Entry</span><span>Amount</span></p>
                     <p><em>Payment</em><span>Card payment<small>10:05</small></span><b class="tour-credit">+£100.00</b></p>
-                    <p><em class="pending">Charge</em><span>Examination, scale and polish<small>09:30</small></span><b>-£150.00</b></p>
+                    <p><em class="pending">Charge</em><span>Examination, scale and polish<small>09:30</small><mark>£50.00 unpaid</mark></span><b>-£150.00</b></p>
                     <p class="tour-total"><span>Balance now</span><b class="tour-debit">-£50.00</b></p>
                   </div>
                 </div>
@@ -446,6 +451,7 @@
                   role="img"
                   aria-label="Simplified Symly recalls report: two recalls due, grouped by days overdue, and the two patients with their recall type and days overdue. Fictional example data."
                 >
+                  <p class="dash-panel tour-tabs tour-tabs-top"><span>Team</span><span>Operations</span><b>Reports</b><span>Analytics</span></p>
                   <div class="tour-head">
                     <b class="tour-heading">Recalls</b
                     ><span class="tour-action">Export</span>
@@ -458,18 +464,22 @@
                   </div>
                   <div class="dash-panel tour-list">
                     <p class="tour-card-head"><b>Overdue recalls</b><small>2 patients</small></p>
+                    <p class="tour-row-head"><span>Patient and recall</span><span>Overdue</span></p>
                     <p><i class="avatar">NP</i><span>Noah Patel<small>Dentist examination</small></span><em class="tour-late">60 days</em></p>
                     <p><i class="avatar">IA</i><span>Isaac Ali<small>Hygienist appointment</small></span><em class="tour-late">30 days</em></p>
+                    <p class="tour-total"><small>Showing 2 of 2 recalls</small></p>
                   </div>
                 </div>
               </div>
             </div>
             <div class="product-caption">
-              <span class="tour-hint-swipe"
-                ><i></i>Four screens. Swipe to see each one →</span
-              ><label class="tour-pause"
-                ><input type="checkbox"> Pause the screens</label
-              ><small>Representative screens · fictional data</small>
+              <div class="tour-dots" role="radiogroup" aria-label="Choose a screen">
+                <input class="visually-hidden" type="radio" name="tour-screen" id="tour-dot-1"><label for="tour-dot-1"><span class="visually-hidden">Appointments</span></label>
+                <input class="visually-hidden" type="radio" name="tour-screen" id="tour-dot-2"><label for="tour-dot-2"><span class="visually-hidden">Patient record</span></label>
+                <input class="visually-hidden" type="radio" name="tour-screen" id="tour-dot-3"><label for="tour-dot-3"><span class="visually-hidden">Billing</span></label>
+                <input class="visually-hidden" type="radio" name="tour-screen" id="tour-dot-4"><label for="tour-dot-4"><span class="visually-hidden">Recalls</span></label>
+              </div>
+              <small>Representative screens · fictional data</small>
             </div>
           </figure>
         </div>

@@ -345,7 +345,6 @@ p {
   scroll-snap-align: start;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   color: var(--ink);
   font-size: 11px;
   line-height: 1.3;
@@ -374,14 +373,32 @@ p {
   .tour-track:focus .tour-panel {
     animation-play-state: paused;
   }
-  .product-stage:has(.tour-pause input:checked) .tour-panel {
+  /* The dots follow the screen that shows. */
+  .tour-dots label::before {
+    animation: tour-dot 28s step-end infinite;
+  }
+  .tour-dots label:nth-of-type(2)::before {
+    animation-delay: -21s;
+  }
+  .tour-dots label:nth-of-type(3)::before {
+    animation-delay: -14s;
+  }
+  .tour-dots label:nth-of-type(4)::before {
+    animation-delay: -7s;
+  }
+  .product-stage:hover .tour-dots label::before,
+  .product-stage:has(.tour-track:focus) .tour-dots label::before {
     animation-play-state: paused;
   }
-  .product-caption .tour-hint-swipe {
-    display: none;
+}
+@keyframes tour-dot {
+  0% {
+    width: 20px;
+    background: var(--purple);
   }
-  .product-caption .tour-pause {
-    display: inline-flex;
+  25% {
+    width: 8px;
+    background: #b9addf;
   }
 }
 /* Each screen shows, goes out to the left, and comes back in from the right. */
@@ -438,10 +455,20 @@ p {
   background: var(--purple);
   color: #fff;
 }
-.tour-tabs {
+.tour-record {
+  margin-bottom: 12px;
+}
+.tour-panel .tour-tabs {
   display: flex;
   gap: 4px;
-  margin-block: 12px;
+  padding: 6px 8px;
+}
+.tour-record .tour-tabs {
+  border-top: 1px solid var(--plum-faint);
+  background: #fbfaff;
+}
+.tour-panel .tour-tabs-top {
+  margin-bottom: 12px;
 }
 .tour-tabs > * {
   color: var(--muted);
@@ -544,7 +571,39 @@ p {
 }
 .tour-list > .tour-total {
   justify-content: flex-end;
+  margin-top: auto;
   background: #f7f6fd;
+}
+.tour-panel > .tour-list {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.tour-ledger > p:not(.tour-card-head) {
+  padding-block: 16px;
+}
+.tour-ledger mark {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #ffe6ea;
+  color: #b3122f;
+  font-size: 10px;
+  font-weight: 600;
+}
+.tour-list > .tour-row-head > span:last-child {
+  flex: none;
+}
+.tour-list > .tour-row-head {
+  justify-content: space-between;
+  padding-block: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+.tour-panel .tour-card-head .tour-tabs {
+  padding: 0;
 }
 .tour-list > .tour-total > span:not(.tour-tooth-tag, .tour-action) {
   flex: none;
@@ -572,9 +631,9 @@ p {
 .tour-teeth {
   display: block;
   width: 100%;
-  max-width: 320px;
+  max-width: 270px;
   height: auto;
-  margin: 10px auto 12px;
+  margin: 8px auto 10px;
   padding-inline: 14px;
 }
 .tour-tooth-row {
@@ -598,7 +657,7 @@ p {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 11px 14px;
+  padding: 13px 14px;
   border-top: 1px solid var(--plum-faint);
 }
 .tour-list > p:nth-child(2) {
@@ -689,39 +748,64 @@ p {
 }
 .product-caption {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
   margin-top: 18px;
   font-size: 12px;
   color: var(--muted);
 }
-.product-caption > span {
+.tour-dots {
   display: flex;
   align-items: center;
-  gap: 6px;
+  margin: -10px 0 -10px -8px;
 }
-.tour-pause {
-  display: none;
-  align-items: center;
-  gap: 6px;
-  min-height: 24px;
+.tour-dots label {
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  height: 36px;
   cursor: pointer;
 }
-.tour-pause input {
-  width: 16px;
-  height: 16px;
-  margin: 0;
-  accent-color: var(--purple);
+.tour-dots label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #b9addf;
+  transition: width 0.2s, background 0.2s;
 }
-.tour-pause input:focus-visible {
-  outline: 3px solid var(--purple);
-  outline-offset: 2px;
+.tour-dots label:hover::before {
+  background: var(--purple-dark);
 }
-.product-caption i {
-  width: 6px;
-  height: 6px;
+.tour-dots input:checked + label::before {
+  width: 20px;
   background: var(--purple);
-  border-radius: 50%;
+}
+.tour-dots input:focus-visible + label {
+  outline: 3px solid var(--purple);
+  outline-offset: -4px;
+  border-radius: 10px;
+}
+/* A chosen dot stops the slides and shows its screen. */
+.product-stage:has(.tour-dots input:checked) .tour-track {
+  display: grid;
+  overflow: clip;
+  scroll-snap-type: none;
+}
+.product-stage:has(.tour-dots input:checked) .tour-panel {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  animation: none;
+}
+.product-stage:has(.tour-dots input:checked) .tour-dots label::before {
+  animation: none;
+}
+.product-stage:has(#tour-dot-1:checked) .tour-panel:nth-child(1),
+.product-stage:has(#tour-dot-2:checked) .tour-panel:nth-child(2),
+.product-stage:has(#tour-dot-3:checked) .tour-panel:nth-child(3),
+.product-stage:has(#tour-dot-4:checked) .tour-panel:nth-child(4) {
+  visibility: visible;
 }
 .inline-link {
   display: inline-flex;
@@ -2261,6 +2345,7 @@ p {
   }
   .tour-diary > :nth-child(4n),
   .tour-chip,
+  .tour-tabs > :nth-child(2):not(b),
   .tour-stats > :last-child {
     display: none;
   }
@@ -2269,6 +2354,7 @@ p {
   }
   .tour-diary {
     grid-template-columns: 44px repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(44px, 1fr);
   }
   .tour-panel {
     padding: 20px 15px;
