@@ -15,7 +15,7 @@
     <link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
     <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="styles.css?v=1e4735198e">
+    <link rel="stylesheet" href="styles.css?v=729e67ca88">
     <meta name="theme-color" content="#69458f">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:type" content="website">
@@ -353,7 +353,7 @@
                 <div
                   class="tour-panel"
                   role="img"
-                  aria-label="Simplified Symly appointment diary for Monday: three clinicians, five appointments, the free time between them and a lunch break. Fictional example data."
+                  aria-label="Simplified Symly appointment diary for Monday: three clinicians, five appointments and a lunch break. Fictional example data."
                 >
                   <div class="tour-head">
                     <b class="tour-heading">Appointments</b
@@ -400,7 +400,7 @@
                   </div>
                   <p class="tour-tabs"><span>Overview</span><span>Medical</span><b>Clinical</b><span>Billing</span></p>
                   <div class="dash-panel tour-chart">
-                    <p class="tour-card-head"><b>Dental chart</b><small>Front teeth</small></p>
+                    <p class="tour-card-head"><b>Dental chart</b></p>
                     <svg class="tour-teeth" viewBox="0 0 312 132" aria-hidden="true">
                       <defs>
                         <g id="tour-tooth"><polygon points="2,2 2,48 12,30 12,22"/><polygon points="48,2 48,48 38,30 38,22"/><polygon points="2,2 48,2 38,22 12,22"/><polygon points="2,48 48,48 38,30 12,30"/><rect x="12" y="22" width="26" height="8" rx="1"/></g>
@@ -434,18 +434,14 @@
                   <div class="dash-panel tour-patient">
                     <i class="avatar">MS</i
                     ><span><b>Mr Mason Shah<i class="tour-alert">✚</i></b><small>50 years · Private</small></span
-                    ><span class="tour-action">Record payment</span>
+                    ><span class="tour-balance"><small>Balance</small><b class="tour-debit">-£50.00</b></span>
                   </div>
                   <p class="tour-tabs"><span>Overview</span><span>Medical</span><span>Clinical</span><b>Billing</b></p>
-                  <div class="tour-stats">
-                    <div><small>Charged</small><strong>£150.00</strong></div>
-                    <div><small>Paid</small><strong class="tour-credit">£100.00</strong></div>
-                    <div class="tour-stat-due"><small>Balance</small><strong class="tour-debit">-£50.00</strong></div>
-                  </div>
                   <div class="dash-panel tour-list">
-                    <p class="tour-card-head"><b>Ledger</b><small>Mon 9 Nov</small></p>
+                    <p class="tour-card-head"><b>Ledger</b><span class="tour-action">Record payment</span></p>
                     <p><em>Payment</em><span>Card payment<small>10:05</small></span><b class="tour-credit">+£100.00</b></p>
                     <p><em class="pending">Charge</em><span>Examination, scale and polish<small>09:30</small></span><b>-£150.00</b></p>
+                    <p class="tour-total"><span>Balance now</span><b class="tour-debit">-£50.00</b></p>
                   </div>
                 </div>
                 <div
@@ -455,10 +451,9 @@
                 >
                   <div class="tour-head">
                     <b class="tour-heading">Recalls</b
-                    ><span class="tour-chip">Reports</span
                     ><span class="tour-action">Export</span>
                   </div>
-                  <div class="tour-stats tour-stats-four">
+                  <div class="tour-stats">
                     <div class="tour-stat-due"><small>Due</small><strong class="tour-debit">2</strong></div>
                     <div><small>Up to 30 days</small><strong>1</strong></div>
                     <div><small>31 to 90 days</small><strong>1</strong></div>
