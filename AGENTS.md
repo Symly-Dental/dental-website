@@ -9,7 +9,7 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page is the only copy of its document. There is no Word copy, version line or version history.
+The site shows three legal documents as pages. Each page is the only copy of its document.
 
 - `privacy.html` is the privacy notice. It holds only what UK GDPR Articles 13 and 14 require.
 - `complaints.html` is the complaints procedure.
