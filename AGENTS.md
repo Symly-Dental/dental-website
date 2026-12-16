@@ -9,26 +9,19 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page repeats the text of a Word master. The masters are in Google Drive, in `My Drive/Symly/03 Compliance & Security/05 Privacy Notices & Terms/Website`. Each version of a master is its own file, named `<Name> v<version>.docx`. The file with the highest version is the newest. Never delete or overwrite an old version. These are the current masters:
+The site shows three legal documents as pages. Each page is the only copy of its document. There is no Word master.
 
-- `privacy.html` is the privacy notice. Its master is `Privacy Notice v2.1.docx`.
-- `complaints.html` is the complaints procedure. Its master is `Complaints Procedure v1.1.docx`.
-- `accessibility.html` is the accessibility statement. Its master is `Accessibility Statement v1.0.docx`.
+- `privacy.html` is the privacy notice. It holds only what UK GDPR Articles 13 and 14 require. It has no version line and no version history.
+- `complaints.html` is the complaints procedure.
+- `accessibility.html` is the accessibility statement.
 
 To change a legal document, do these steps:
 
-1. Save the Word master as a new file with the next version in its name. Change the text in the new file.
-2. In the master, set the "Last updated" date and update the "Document control" and "Version history" tables.
-3. Get the owner to approve the new version in the master.
-4. Make the page repeat the same text, sentence for sentence.
-5. Set the version and the "Last updated" date on the page. Use the values from the master.
-6. Add a row to the "Version history" table on the page. Use the version, the date and the change from the master.
-7. Keep the heading ids, because other apps link to them, for example `privacy.html#symly-administrators`.
-8. Set the `<lastmod>` of the page in `sitemap.xml`.
-
-- Do not write a page in a different text from its Word master.
-- Do not put the "Document control" table of a master on its page.
-- Do not put the "Author" or "Approved by" columns of the version history on a page.
+1. Get the owner to approve the new text.
+2. Change the page. Set its "Last updated" date and the `dateModified` in its JSON-LD.
+3. On the complaints procedure and the accessibility statement, raise the version and add a row to the "Version history" table.
+4. Keep the heading ids, because other apps link to them, for example `privacy.html#practice-team-sign-in`.
+5. Set the `<lastmod>` of the page in `sitemap.xml`.
 
 ## How to work
 
