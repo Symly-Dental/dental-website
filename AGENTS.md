@@ -9,9 +9,9 @@ The marketing website. It is plain HTML and CSS. GitHub Pages serves the reposit
 
 ## Legal documents
 
-The site shows three legal documents as pages. Each page is the only copy of its document. There is no Word master.
+The site shows three legal documents as pages. Each page is the only copy of its document. There is no Word copy, version line or version history.
 
-- `privacy.html` is the privacy notice. It holds only what UK GDPR Articles 13 and 14 require. It has no version line and no version history.
+- `privacy.html` is the privacy notice. It holds only what UK GDPR Articles 13 and 14 require.
 - `complaints.html` is the complaints procedure.
 - `accessibility.html` is the accessibility statement.
 
@@ -19,9 +19,8 @@ To change a legal document, do these steps:
 
 1. Get the owner to approve the new text.
 2. Change the page. Set its "Last updated" date and the `dateModified` in its JSON-LD.
-3. On the complaints procedure and the accessibility statement, raise the version and add a row to the "Version history" table.
-4. Keep the heading ids, because other apps link to them, for example `privacy.html#practice-team-sign-in`.
-5. Set the `<lastmod>` of the page in `sitemap.xml`.
+3. Keep the heading ids, because other apps link to them, for example `privacy.html#practice-team-sign-in`.
+4. Set the `<lastmod>` of the page in `sitemap.xml`.
 
 ## How to work
 
