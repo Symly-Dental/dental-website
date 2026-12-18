@@ -159,12 +159,6 @@ summary:focus-visible,
   width: 18px;
   height: 18px;
 }
-.button-small {
-  min-height: 44px;
-  padding: 0 17px;
-  font-size: 12px;
-  white-space: nowrap;
-}
 .button-secondary {
   background: transparent;
   color: var(--ink);
@@ -2330,19 +2324,6 @@ p {
   }
   .brand {
     gap: 6px;
-  }
-  .nav-actions {
-    gap: 0;
-  }
-  .button-small {
-    min-height: 44px;
-    padding-inline: 13px;
-    font-size: 12px;
-    gap: 9px;
-  }
-  .button-small svg {
-    width: 14px;
-    height: 14px;
   }
   .mobile-nav {
     gap: 0 12px;
