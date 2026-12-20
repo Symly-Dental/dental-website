@@ -849,11 +849,6 @@ p {
 .inline-link:hover {
   text-decoration: underline;
 }
-.flow-link {
-  margin-top: 12px;
-  font-size: 16px;
-  text-decoration: underline;
-}
 .purple-block {
   color: var(--purple-dark);
   border-color: var(--purple);
