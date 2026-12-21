@@ -26,6 +26,7 @@
   --panel: #f7f6fd;
   --stage: #ddd6f8;
   --dot: #b9addf;
+  --dot-track: #d6cdf5;
   --tooth-line: #3a4452;
   --header: rgba(255, 255, 255, 0.94);
 }
@@ -432,7 +433,7 @@ p {
 @keyframes tour-dot {
   0% {
     width: 20px;
-    background: #d6cdf5;
+    background: var(--dot-track);
   }
   25% {
     width: 8px;
@@ -503,7 +504,7 @@ p {
 }
 .tour-record .tour-tabs {
   border-top: 1px solid var(--plum-faint);
-  background: var(--panel);
+  background: #fbfaff;
 }
 .tour-panel .tour-tabs-top {
   margin-bottom: 12px;
@@ -1483,7 +1484,7 @@ p {
   display: block;
   margin-top: 2px;
   font-size: 9px;
-  color: var(--muted);
+  color: #5f5a78;
 }
 .hub-patient {
   display: flex;
@@ -1506,7 +1507,7 @@ p {
   display: block;
   margin-top: 3px;
   font-size: 9px;
-  color: var(--muted);
+  color: #5f5a78;
 }
 .hub-patient em {
   font-size: 8px;
@@ -1535,7 +1536,7 @@ p {
   flex-shrink: 0;
   width: 46px;
   font-size: 8px;
-  color: var(--muted);
+  color: #5f5a78;
 }
 .hub-activity span {
   flex: 1;
@@ -1549,7 +1550,7 @@ p {
   display: block;
   margin-top: 3px;
   font-size: 8px;
-  color: var(--muted);
+  color: #5f5a78;
 }
 .hub-activity i {
   flex-shrink: 0;
@@ -2298,7 +2299,7 @@ p {
 }
 @media (max-width: 560px) {
   html {
-    scroll-padding-top: 160px;
+    scroll-padding-top: 175px;
   }
   .container {
     width: calc(100% - 40px);
@@ -2542,6 +2543,7 @@ p {
     --panel: #191330;
     --stage: #2c2350;
     --dot: #8476c0;
+    --dot-track: #54458f;
     --tooth-line: #b6b0cf;
     --header: rgba(30, 24, 56, 0.94);
   }
@@ -2576,6 +2578,15 @@ p {
   }
   .window-dots i {
     background: var(--plum-line);
+  }
+  .tour-record .tour-tabs {
+    background: var(--panel);
+  }
+  .hub-brand small,
+  .hub-patient small,
+  .hub-activity small,
+  .hub-activity time {
+    color: var(--muted);
   }
   .blue-block,
   .tag-tablet {
