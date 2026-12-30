@@ -29,8 +29,8 @@ Do these steps for each change:
 1. Create a branch and a worktree in `../worktrees/dental-website/`. Do not work in the main checkout.
 2. Make the change. Follow the rules in the sections below.
 3. Run the checks in [Verification](#verification).
-4. Start two adversarial review agents to review the change. Fix each issue that they find.
-5. Do an aggressive cleanup pass on the changes.
+4. Start two adversarial review agents on the code changes, with `effort: medium`. Fix each issue that they find. A change to `README.md` or `AGENTS.md` only needs no review.
+5. Do an aggressive cleanup pass. If fewer than 200 lines changed in one area (tests and docs do not count), do it yourself and read each changed file in full. For a larger change, or a change to a security-critical path, start a fresh cleanup agent with `effort: low`.
 6. Report what you ran, what failed, what is not finished, and what you skipped and why.
 7. After the merge, clean up as [Branches and worktrees](#branches-and-worktrees) says.
 
@@ -48,7 +48,7 @@ Do these steps for each change:
 
 ## Branches and worktrees
 
-Put each worktree in `../worktrees/dental-website/<name>`. The shared `worktrees` folder is next to the main checkout. Do not put a worktree in the repo folder, because tools scan it. Do not put a worktree loose next to the repo folder.
+Put each worktree in `../worktrees/dental-website/<name>`, in the shared folder next to the main checkout. Never put one in the repo folder, because tools scan it, or loose next to it.
 
 - In the main checkout, create one with `git worktree add -b <branch> ../worktrees/dental-website/<name> main`.
 
@@ -70,15 +70,11 @@ Ask the user before each destructive action. Do it only after a clear yes, or wh
 - These actions are also destructive: delete files, worktrees or data, and drop or change a database.
 - Name the action and its targets. Say if you can undo it.
 - A yes for one action does not apply to the next action.
-- The cleanup after a merge needs no yes. [Branches and worktrees](#branches-and-worktrees) gives its steps and limits.
+- The [cleanup after a merge](#branches-and-worktrees) needs no yes.
 
 ## Writing
 
-Write docs, code comments, commit messages and PR descriptions as a TLDR:
-
-- Give only the short summary: what it is, what it does, or what changed.
-- Leave out background, history and detail that the reader does not need.
-- Add more detail only when someone asks for it.
+Write docs, code comments, commit messages and PR descriptions as a TLDR: only what it is, what it does or what changed. Add background, history or more detail only when someone asks for it.
 
 Code, commands, file names and page copy are not in this rule.
 
